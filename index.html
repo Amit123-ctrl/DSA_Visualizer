@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DSA Visualizer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <h1>DSA Visualizer</h1>
+
+  <div class="controls">
+    <label for="structureSelect">Select Structure:</label>
+    <select id="structureSelect">
+      <option value="array">Array</option>
+      <option value="stack">Stack</option>
+      <option value="queue">Queue</option>
+      <option value="bst">Binary Search Tree</option>
+    </select>
+  </div>
+
+  <div id="structureControls"></div>
+  <svg id="canvas"></svg>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
