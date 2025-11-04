@@ -39,7 +39,7 @@ Architecture: Modular JS components for each data structure
 
 Clone this repository:
 
-git clone https://github.com/<your-username>/DSA-Visualizer.git
+git clone https://github.com/Amit123-ctrl/DSA-Visualizer.git
 
 
 Navigate to the folder:
@@ -60,8 +60,8 @@ Open index.html in your browser.
 💾 Import/export structure states
 
 📸 Preview
+<img width="1908" height="910" alt="image" src="https://github.com/user-attachments/assets/200a49c3-6f17-4cb3-9cf3-459db61e0d23" />
 
-(Add screenshot or gif once the visuals are ready)
 
 💬 Contribute
 
